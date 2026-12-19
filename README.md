@@ -14,7 +14,6 @@ synchronised cameras, an eye-safe LiDAR and a YOLOv8 detector.
 | [skyguard-drone-detector](https://github.com/osama-alzedani/skyguard-drone-detector) | Results of our detector that tells drones from birds, airplanes and helicopters: 96.7% mAP@50 on the AOD-4 test split (code kept private) | Python · YOLOv8 · ONNX Runtime |
 | [murshid-ai-advisor](https://github.com/osama-alzedani/murshid-ai-advisor) | AI academic advisor agent: the model chooses tools, the tools compute every number | Python · LangChain · Flask · SQLite |
 | [ce-data-analysis-agent](https://github.com/osama-alzedani/ce-data-analysis-agent) | Natural-language analysis of engineering lab data with tables, charts and recommendations | Python · Flask · pandas · LLM tool calling |
-| [serpent-linear-transform-vhdl](https://github.com/osama-alzedani/serpent-linear-transform-vhdl) | Serpent cipher linear transformation in VHDL with a self-checking testbench | VHDL · Xilinx ISE |
 
 ### Tools
 
